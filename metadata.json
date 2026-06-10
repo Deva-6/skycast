@@ -1,0 +1,6 @@
+{
+  "name": "SkyCast",
+  "description": "An interactive, client-side machine learning weather forecasting dashboard based on coordinate geographical climate history, featuring multiple regression algorithms (Linear, Ridge, KNN, Polynomial), loss dashboards, and a sleek pure black dark canvas.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
