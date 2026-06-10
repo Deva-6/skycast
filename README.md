@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# SkyCast
 
-# Run and deploy your AI Studio app
+SkyCast is a machine learning-based weather forecasting dashboard that provides real-time weather insights, predictive analytics, and interactive visualizations.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/6bb46825-167c-4010-87e0-b3900cf83ac4
+- Real-time weather dashboard
+- City-based weather search
+- Current location weather support
+- Hourly and daily forecast view
+- ML-based weather trend analysis
+- Interactive charts and weather metrics
+- Clean black dashboard UI
+
+## Tech Stack
+
+- React
+- TypeScript
+- Node.js
+- Vite
+- Tailwind CSS
+- Open-Meteo API
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev
